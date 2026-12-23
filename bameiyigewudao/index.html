@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>舞蹈动作_零基础舞蹈动作分解教学_舞蹈动作指导网课</title>
+<meta name="description" content="舞蹈动作系统教学平台，详解基础舞蹈动作要领、发力技巧与常见错误，零基础也能跟着分解动作循序渐进练好每一个舞蹈动作。">
+<meta name="keywords" content="舞蹈动作,舞蹈动作教学,舞蹈动作分解,零基础舞蹈动作">
+<style>
+:root{
+  --violet:#6a3df0;
+  --violet-deep:#4520b8;
+  --violet-soft:#efe9ff;
+  --ink:#181423;
+  --ink-soft:#4b4560;
+  --line:#e4e0f0;
+  --bg:#f7f6fb;
+  --card:#ffffff;
+  --teal:#0bb894;
+  --amber:#f5a623;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(69,32,184,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--violet-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+::selection{background:var(--violet-soft);color:var(--violet-deep)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,246,251,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--violet-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--violet),var(--teal));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);color:var(--violet-deep);
+  border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;
+  font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--violet-soft);color:var(--violet-deep);text-decoration:none}
+.main-nav a.is-active{background:var(--violet-deep);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#2a1458 0%,#4a1f9e 48%,#2f1a6b 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(11,184,148,.35),transparent 45%),
+             radial-gradient(circle at 12% 85%,rgba(106,61,240,.5),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:clamp(3rem,7vw,5.5rem) 1.2rem clamp(2.5rem,6vw,4rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.28;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#9ff3e0}
+.hero p.lead{
+  font-size:clamp(1rem,1.5vw,1.12rem);color:#dcd3ff;margin:0 0 1.6rem;
+  max-width:44ch;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.6rem;font-weight:600;
+  font-size:.98rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:#fff;color:var(--violet-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.28);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:24px;padding:1.2rem;backdrop-filter:blur(6px);
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;
+}
+.hero-figure{grid-column:span 2;border-radius:16px;overflow:hidden}
+.hero-stat{
+  background:rgba(255,255,255,.1);border-radius:14px;padding:.7rem .9rem;
+}
+.hero-stat strong{display:block;font-size:1.35rem;color:#9ff3e0;line-height:1.3}
+.hero-stat span{font-size:.82rem;color:#cfc4f7}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.2rem}
+.sec-head{margin-bottom:1.8rem;max-width:66ch}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.4px;
+  color:var(--violet-deep);background:var(--violet-soft);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,3vw,2.05rem);margin:0 0 .6rem;line-height:1.35;color:var(--ink);
+}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:1rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cdc0f7}
+.card h3{margin:.7rem 0 .5rem;font-size:1.12rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.card .thumb{border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:var(--violet-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:600;padding:.15rem .55rem;
+  border-radius:8px;background:var(--violet-soft);color:var(--violet-deep);
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border-radius:12px;
+  border:1px solid var(--line);background:var(--card);font-size:.95rem;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--violet)}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--violet);color:var(--violet-deep)}
+.chip.is-on{background:var(--violet-deep);color:#fff;border-color:var(--violet-deep)}
+.filter-hint{font-size:.88rem;color:var(--ink-soft);flex-basis:100%;margin-top:.2rem}
+.empty-note{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-note.show{display:block}
+
+/* course card footer */
+.card-foot{
+  display:flex;align-items:center;gap:.6rem;margin-top:1rem;
+  padding-top:.9rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--ink-soft);
+}
+.like-btn{
+  margin-left:auto;background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--teal);color:var(--teal)}
+.like-btn.is-on{background:#e6fbf6;border-color:var(--teal);color:#03846c;font-weight:700}
+.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.fav-btn:hover{border-color:var(--amber);color:#b26f00}
+.fav-btn.is-on{background:#fff5e2;border-color:var(--amber);color:#b26f00;font-weight:700}
+
+/* dark band */
+.band{
+  background:linear-gradient(120deg,#1b1040,#3d1f8c 60%,#1f2a63);
+  color:#fff;
+}
+.band .sec-head h2{color:#fff}
+.band .sec-head p{color:#cfc4f7}
+.band .sec-head .kicker{background:rgba(255,255,255,.14);color:#9ff3e0}
+.step-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;margin:0;padding:0}
+.step-list li{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1.1rem;transition:.25s;
+}
+.step-list li:hover{background:rgba(255,255,255,.13);transform:translateY(-4px)}
+.step-list .num{
+  font-size:1.6rem;font-weight:800;color:#9ff3e0;line-height:1;display:block;margin-bottom:.5rem;
+}
+.step-list h3{font-size:1.02rem;margin:0 0 .4rem;color:#fff}
+.step-list p{margin:0;font-size:.9rem;color:#cfc4f7}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.1rem;font-weight:600;font-size:1rem;
+  list-style:none;display:flex;align-items:center;gap:.7rem;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::before{
+  content:"+";flex:0 0 24px;height:24px;border-radius:50%;
+  background:var(--violet-soft);color:var(--violet-deep);
+  display:grid;place-items:center;font-size:1rem;font-weight:800;transition:.2s;
+}
+.faq-item[open] summary::before{content:"−";background:var(--violet-deep);color:#fff}
+.faq-item p{padding:0 1.1rem 1.05rem 2.8rem;margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.4rem,3vw,2rem);margin:.8rem 0 .8rem}
+.split p{color:var(--ink-soft)}
+.fact-row{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.4rem}
+.fact-row div strong{display:block;font-size:1.5rem;color:var(--violet-deep);line-height:1.3}
+.fact-row div span{font-size:.85rem;color:var(--ink-soft)}
+
+/* newsletter / cta */
+.cta-box{
+  background:var(--card);border:1px solid var(--line);border-radius:24px;
+  padding:clamp(1.4rem,4vw,2.4rem);display:grid;grid-template-columns:1.1fr .9fr;
+  gap:clamp(1.2rem,3vw,2.4rem);align-items:center;box-shadow:var(--shadow);
+}
+.cta-box h2{margin:.4rem 0 .6rem;font-size:clamp(1.3rem,2.8vw,1.8rem)}
+.cta-box p{color:var(--ink-soft);margin:0 0 1rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;min-width:0;padding:.7rem .95rem;border-radius:12px;
+  border:1px solid var(--line);font-size:.95rem;background:var(--bg);color:var(--ink);
+}
+.cta-form button{
+  border:none;border-radius:12px;padding:.7rem 1.4rem;font-size:.95rem;font-weight:700;
+  background:linear-gradient(135deg,var(--violet),var(--violet-deep));color:#fff;cursor:pointer;
+  transition:.22s;
+}
+.cta-form button:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(69,32,184,.32)}
+.cta-note{font-size:.85rem;color:var(--ink-soft);margin-top:.6rem}
+
+/* footer */
+.site-footer{background:#150e2b;color:#c9c0e6;padding:2.6rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{margin:0 0 .8rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c9c0e6}
+.site-footer a:hover{color:#9ff3e0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8d84ad;
+}
+
+/* toast + back top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1b1040;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--violet-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.28s;z-index:100;box-shadow:var(--shadow);
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:#fff;color:var(--violet-deep)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,10,45,.6);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;
+  padding:1.6rem;position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal .close{
+  position:absolute;top:.7rem;right:.9rem;border:none;background:var(--violet-soft);
+  color:var(--violet-deep);width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;
+}
+.copy-line{
+  display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap;
+}
+.copy-line input{
+  flex:1 1 200px;min-width:0;padding:.6rem .8rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.9rem;background:var(--bg);color:var(--ink);
+}
+.copy-line button{
+  border:none;border-radius:10px;padding:.6rem 1.1rem;background:var(--violet-deep);
+  color:#fff;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .step-list{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-card{max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    flex-basis:100%;margin-left:0;display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0}
+  .main-nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2,.split,.cta-box{grid-template-columns:1fr}
+  .step-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-card{grid-template-columns:repeat(2,1fr)}
+  .hero-card .hero-figure{grid-column:span 2}
+  .split img{order:-1}
+}
+@media (max-width:420px){
+  body{font-size:15.5px}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>舞蹈动作</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#base" class="is-active">基础要领</a></li>
+        <li><a href="#courses">动作库</a></li>
+        <li><a href="#path">练习路径</a></li>
+        <li><a href="#detail">动作解析</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>把每一个<em>舞蹈动作</em>拆开教会你</h1>
+        <p class="lead">从站姿、重心到发力节奏，我们提供系统化的舞蹈动作分解教学。零基础也能按阶段推进，把模糊的“感觉”变成可重复、可检验的具体舞蹈动作。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">浏览动作库</a>
+          <a class="btn btn-ghost" href="#path">查看练习路径</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=70" alt="舞者在练功房练习舞蹈动作，展示身体线条与控制力" loading="lazy">
+        </div>
+        <div class="hero-stat"><strong>260+</strong><span>舞蹈动作分解</span></div>
+        <div class="hero-stat"><strong>18</strong><span>种风格分类</span></div>
+        <div class="hero-stat"><strong>12 周</strong><span>零基础进阶周期</span></div>
+        <div class="hero-stat"><strong>4.9 / 5</strong><span>学员动作评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BASE -->
+  <section id="base">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">基础要领</span>
+        <h2>决定舞蹈动作质量的三件事</h2>
+        <p>很多人练了很久仍然“动作不像”，问题往往不在动作本身，而在支撑动作的基础能力。下面三块是任何舞蹈动作的共同底座，先用 4 周时间把它们练稳，后面的学习效率会明显提升。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=700&q=70" alt="舞者在镜前调整站姿与重心，练习稳定的舞蹈动作基础" loading="lazy">
+          </div>
+          <span class="tag">站姿与重心</span>
+          <h3>重心稳定，舞蹈动作才有落点</h3>
+          <p>每个舞蹈动作都建立在支撑腿之上的重心控制。练习时先找到脚掌三点着地的感觉，再让躯干保持轻微前倾，避免左右晃动。重心一旦稳定，转身、下沉、跳跃类的舞蹈动作都会变得干净利落。</p>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=70" alt="舞者练习核心控制与呼吸配合，完成舞蹈动作的发力训练" loading="lazy">
+          </div>
+          <span class="tag">呼吸与核心</span>
+          <h3>呼吸配合，舞蹈动作才不会僵硬</h3>
+          <p>舞蹈动作的舒展感来自呼吸。发力前吸气蓄势，动作到位时呼气释放，核心微微收紧让躯干成为整体。这样处理，同一个舞蹈动作的观感会从“摆姿势”变成“有弹性地流动”。</p>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=700&q=70" alt="舞者跟随节拍练习舞蹈动作的节奏与延展" loading="lazy">
+          </div>
+          <span class="tag">节奏与延展</span>
+          <h3>节奏是骨架，延展是皮肤</h3>
+          <p>先把舞蹈动作踩在节拍上，做到卡点准确；再在动作末端加入延伸与停顿，让画面更有张力。节奏感可以通过数拍练习建立，延展则依靠肩、肘、膝的末端意识逐步打开。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">动作库</span>
+        <h2>按风格筛选，找到适合你的舞蹈动作</h2>
+        <p>输入关键词搜索，或点击标签筛选。每个条目都标注了难度、时长与练习重点，方便你把舞蹈动作安排进每周的训练计划里。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索舞蹈动作，例如：转身、爵士、抖动、下沉"> 
+        <button class="chip is-on" data-cat="all">全部</button>
+        <button class="chip" data-cat="jazz">爵士</button>
+        <button class="chip" data-cat="hiphop">街舞</button>
+        <button class="chip" data-cat="classic">古典</button>
+        <button class="chip" data-cat="latin">拉丁</button>
+        <button class="chip" data-cat="stretch">柔韧</button>
+        <div class="filter-hint" id="filterHint">共 8 个舞蹈动作教学条目，当前显示 8 个。</div>
+      </div>
+
+      <div class="grid-3" id="courseGrid">
+
+        <article class="card course-item" data-cat="jazz" data-key="爵士 转身 肩部 律动">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=700&q=70" alt="爵士舞者练习回头转身类舞蹈动作，肩线清晰" loading="lazy"></div>
+          <span class="tag">爵士 · 入门</span>
+          <h3>回头转身组合舞蹈动作</h3>
+          <p>从预转的肩部带动开始，逐步完成胯部跟随与视线切换。重点是转身瞬间的核心锁紧，避免舞蹈动作散掉重心。</p>
+          <div class="card-foot">
+            <span>24 分钟</span>
+            <button class="like-btn" data-like="0">♡ 128</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-item" data-cat="hiphop" data-key="街舞 bounce 弹跳 律动">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="街舞舞者在街头练习弹跳律动类舞蹈动作" loading="lazy"></div>
+          <span class="tag">街舞 · 入门</span>
+          <h3>弹跳律动基础舞蹈动作</h3>
+          <p>膝盖缓冲与上身的反向摆动构成街舞最核心的舞蹈动作感。跟着节拍从慢速开始，建立松弛而不失控制的弹动。</p>
+          <div class="card-foot">
+            <span>18 分钟</span>
+            <button class="like-btn" data-like="0">♡ 96</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-item" data-cat="classic" data-key="古典 手位 提沉 圆">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1542596594-649edbc13630?auto=format&fit=crop&w=700&q=70" alt="古典舞者练习手位与提沉呼吸的舞蹈动作" loading="lazy"></div>
+          <span class="tag">古典 · 进阶</span>
+          <h3>提沉呼吸与手位舞蹈动作</h3>
+          <p>以呼吸带动躯干起伏，手臂走出圆弧路线。这个舞蹈动作组合能显著改善动作的圆润度与整体气场。</p>
+          <div class="card-foot">
+            <span>32 分钟</span>
+            <button class="like-btn" data-like="0">♡ 213</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-item" data-cat="latin" data-key="拉丁 胯部 重心 移动">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519925610903-381054cc2a1c?auto=format&fit=crop&w=700&q=70" alt="拉丁舞者练习胯部摆动与重心移动的舞蹈动作" loading="lazy"></div>
+          <span class="tag">拉丁 · 入门</span>
+          <h3>胯部八字节拍舞蹈动作</h3>
+          <p>先分解出左右换重的两步，再叠加胯部摆动，最后合成为完整的舞蹈动作。适合改善躯干僵硬、动作生硬的问题。</p>
+          <div class="card-foot">
+            <span>26 分钟</span>
+            <button class="like-btn" data-like="0">♡ 174</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-item" data-cat="stretch" data-key="柔韧 开肩 拉伸 练习">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="舞者进行开肩与腿部拉伸，为高难度舞蹈动作做准备" loading="lazy"></div>
+          <span class="tag">柔韧 · 基础</span>
+          <h3>开肩与腿部拉伸组合</h3>
+          <p>柔韧度直接决定舞蹈动作的幅度上限。这套拉伸组合强调呼吸节奏与持久度，建议在每次练习前后各做一次。</p>
+          <div class="card-foot">
+            <span>15 分钟</span>
+            <button class="like-btn" data-like="0">♡ 88</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-item" data-cat="jazz" data-key="爵士 wave 波浪 手臂">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=700&q=70" alt="舞者练习手臂波浪形舞蹈动作，动作连贯流畅" loading="lazy"></div>
+          <span class="tag">爵士 · 进阶</span>
+          <h3>手臂波浪连贯舞蹈动作</h3>
+          <p>把波浪拆成肩、肘、腕三个节点依次启动，再合成一气呵成的舞蹈动作。练习时可用镜子观察节点之间的时差是否均匀。</p>
+          <div class="card-foot">
+            <span>21 分钟</span>
+            <button class="like-btn" data-like="0">♡ 152</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-item" data-cat="hiphop" data-key="街舞 卡点 定格 力量">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1540324155974-752720f88430?auto=format&fit=crop&w=700&q=70" alt="街舞舞者完成强卡点定格舞蹈动作" loading="lazy"></div>
+          <span class="tag">街舞 · 进阶</span>
+          <h3>强卡点定格舞蹈动作</h3>
+          <p>力量在最后一拍瞬间释放并锁住，形成干脆的视觉停顿。掌握这个舞蹈动作的关键是提前半拍预备，避免动作撞车。</p>
+          <div class="card-foot">
+            <span>28 分钟</span>
+            <button class="like-btn" data-like="0">♡ 137</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-item" data-cat="classic" data-key="古典 旋转 稳定性 平衡">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1585208798174-6cedd86e019a?auto=format&fit=crop&w=700&q=70" alt="舞者练习单腿旋转类舞蹈动作的平衡与稳定性" loading="lazy"></div>
+          <span class="tag">古典 · 进阶</span>
+          <h3>单腿旋转稳定舞蹈动作</h3>
+          <p>旋转类舞蹈动作最忌视线乱晃。用固定视线点练习圈数，配合脚踝与膝盖的收紧，逐步把舞蹈动作做得干净可控。</p>
+          <div class="card-foot">
+            <span>30 分钟</span>
+            <button class="like-btn" data-like="0">♡ 109</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的舞蹈动作，换一个关键词或者点击“全部”看看。</p>
+    </div>
+  </section>
+
+  <!-- PATH -->
+  <section id="path" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">练习路径</span>
+        <h2>四步法：把陌生舞蹈动作变成身体记忆</h2>
+        <p>我们的教学结构遵循“看懂—拆开—慢练—合练”的顺序。按这个路径走完一遍，一个陌生的舞蹈动作通常只需三到五次练习就能站得住。</p>
+      </div>
+      <ol class="step-list">
+        <li>
+          <span class="num">01</span>
+          <h3>看懂起点</h3>
+          <p>先确认舞蹈动作起始的脚尖方向、胯的位置和视线落点，把这三个信息记牢，再看后续分解。</p>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <h3>拆开节点</h3>
+          <p>把舞蹈动作切成三到四个关键帧，每个停顿两拍，只求位置正确，不做速度要求。</p>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <h3>慢速连起来</h3>
+          <p>以原速的一半把舞蹈动作串完，注意重心是否在中途偏移，偏移处就是需要单独加练的地方。</p>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <h3>合上节奏</h3>
+          <p>回到原速加入延展与表情，连续做三遍不掉拍，这个舞蹈动作才算真正进入你的身体。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- DETAIL / SPLIT -->
+  <section id="detail">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker" style="display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.4px;color:var(--violet-deep);background:var(--violet-soft);padding:.22rem .7rem;border-radius:999px;">动作解析</span>
+          <h2>为什么同一个舞蹈动作，别人做起来更好看</h2>
+          <p>动作的完成度差别，多数出在三个细节上：一是预备，舞者在动作开始前已经有方向；二是过程，关节顺序清晰、没有抢拍；三是收尾，动作结束后仍有控制而不是直接塌掉。我们把这个思路写进每一条舞蹈动作教程，学员只要照着检查表逐项核对，进步会非常直观。</p>
+          <p>此外，练习时建议用手机以固定机位录一段，与教学视频做逐帧对比。很多自己感觉不到的问题——比如肩膀先动、膝盖内扣、重心后仰——在录像里一目了然。把问题记录下来，下一轮练习只针对两到三个点修正，效率比反复整段跟跳要高得多。</p>
+          <div class="fact-row">
+            <div><strong>3 次</strong><span>平均掌握周期</span></div>
+            <div><strong>6 项</strong><span>自检核对点</span></div>
+            <div><strong>半速</strong><span>推荐起始速度</span></div>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=880&q=70" alt="舞者对着镜子逐帧复盘舞蹈动作细节" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见疑问</span>
+        <h2>关于舞蹈动作练习的高频问题</h2>
+        <p>这些问题来自学员评论区，我们挑选了被问得最多的几条做了完整回答，点击标题可以展开查看。</p>
+      </div>
+
+      <details class="faq-item" open>
+        <summary>完全没有基础，多久能学会一个完整的舞蹈动作？</summary>
+        <p>一般在每周三次、每次二十分钟的练习强度下，入门难度的单个舞蹈动作需要三到五次练习；如果是两拍以上的组合，通常需要一到两周。前期别追求速度，先把节点位置和重心找准，后面的提速会顺很多。</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>练习舞蹈动作时总是站不稳，是哪里出了问题？</summary>
+        <p>优先检查三点：脚掌是否平均受力、膝盖是否锁死、视线是否乱飘。多数不稳来自膝盖过度伸直导致缓冲消失，以及动作启动时核心没有提前收紧。把速度降到一半再练一遍，通常就能明显改善。</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>不同类型的舞蹈动作可以一起练吗？</summary>
+        <p>可以，但建议同一周内只专注一到两种风格。街舞的松弛与古典的呼吸方式对躯干的要求差异很大，同时练容易互相干扰动作质感。先在一个风格里建立稳定的舞蹈动作习惯，再扩展会更容易。</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>每天都很忙，一次练习多长时间合适？</summary>
+        <p>二十分钟的专注练习胜过一小时的心不在焉。可以拆成“五分钟热身拉伸 + 十分钟主练 + 五分钟复盘”，哪怕只有碎片时间也能完成。关键是每天碰一次，让身体对舞蹈动作保持记忆。</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>练习后肌肉酸痛，还要继续做舞蹈动作吗？</summary>
+        <p>轻度酸痛属于正常反应，可以做低强度的柔韧和节奏练习；如果出现关节刺痛或某个方向动作幅度明显受限，应当先休息并排查原因。热身与拉伸不要省略，它们能大幅降低动作代偿的风险。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <span class="kicker" style="display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.4px;color:var(--violet-deep);background:var(--violet-soft);padding:.22rem .7rem;border-radius:999px;">加入我们</span>
+          <h2>每周一封舞蹈动作练习信</h2>
+          <p>订阅后每周会收到一份练习安排，包含三个推荐舞蹈动作、对应的分解要点与一份自检清单。我们会根据你选择的风格推送内容，随时可以退订。</p>
+          <form class="cta-form" id="ctaForm">
+            <input type="email" id="ctaEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">订阅练习信</button>
+          </form>
+          <p class="cta-note" id="ctaNote">已有 2.4 万名舞者订阅，我们不会向第三方提供你的邮箱。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1502519144081-acca18599776?auto=format&fit=crop&w=760&q=70" alt="舞蹈教室中学员一起练习舞蹈动作的日常场景" loading="lazy" style="border-radius:18px">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>舞蹈动作</h3>
+        <p>我们专注于舞蹈动作的分解教学与训练方法研究，为不同基础的舞者提供清晰、可执行的练习路径，让每一个舞蹈动作都有据可依。</p>
+        <p>内容涵盖爵士、街舞、古典、拉丁与柔韧训练等多个方向，持续更新中。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#base">基础要领</a></li>
+          <li><a href="#courses">动作库</a></li>
+          <li><a href="#path">练习路径</a></li>
+          <li><a href="#detail">动作解析</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>行动入口</h3>
+        <ul>
+          <li><a href="#join">订阅练习信</a></li>
+          <li><a href="#" id="shareLink">分享本页给舞友</a></li>
+          <li><a href="#" id="copyLink">复制页面链接</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 舞蹈动作教学平台 · 内容仅供学习参考</span>
+      <span>最后更新：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">分享页面</h3>
+    <p>把这份舞蹈动作练习资料发给你的舞友，一起打卡更容易坚持。</p>
+    <div class="copy-line">
+      <input type="text" id="modalUrl" readonly>
+      <button id="modalCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('is-active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 搜索 + 标签筛选 */
+  var items = Array.prototype.slice.call(document.querySelectorAll('.course-item'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var catOk = currentCat === 'all' || el.dataset.cat === currentCat;
+      var key = (el.dataset.key + ' ' + el.textContent).toLowerCase();
+      var qOk = q === '' || key.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterHint.textContent = '共 ' + items.length + ' 个舞蹈动作教学条目，当前显示 ' + shown + ' 个。';
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.textContent.replace(/[^\d]/g,''), 10) || 0;
+      var on = btn.classList.toggle('is-on');
+      var n = on ? base + 1 : Math.max(base - 1, 0);
+      btn.textContent = (on ? '♥ ' : '♡ ') + n;
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 订阅表单 */
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaEmail = document.getElementById('ctaEmail');
+  var ctaNote = document.getElementById('ctaNote');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = ctaEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      ctaNote.textContent = '请填写正确的邮箱格式，例如 name@example.com。';
+      return;
+    }
+    ctaNote.textContent = '订阅成功！练习信将发送到 ' + v + '，请留意收件箱。';
+    ctaEmail.value = '';
+    showToast('已成功订阅舞蹈动作练习信');
+  });
+
+  /* 分享 / 复制链接弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalUrl = document.getElementById('modalUrl');
+  var modalCopy = document.getElementById('modalCopy');
+  function openModal(){
+    modalUrl.value = window.location.href;
+    modalMask.classList.add('show');
+    modalUrl.focus();
+    modalUrl.select();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('shareLink').addEventListener('click', function(e){
+    e.preventDefault(); openModal();
+  });
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    copyText(window.location.href, '链接已复制到剪贴板');
+  });
+  modalCopy.addEventListener('click', function(){
+    copyText(modalUrl.value, '链接已复制到剪贴板');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); })
+        .catch(function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "舞蹈动作",
+  "alternateName": "舞蹈动作教学平台",
+  "url": "https://www.dancemove-guide.example/",
+  "description": "舞蹈动作系统教学平台，详解基础舞蹈动作要领、发力技巧与常见错误，零基础也能跟着分解动作循序渐进练好每一个舞蹈动作。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "舞蹈动作教学平台",
+    "description": "专注舞蹈动作分解教学与训练方法研究的在线学习平台。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.dancemove-guide.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
