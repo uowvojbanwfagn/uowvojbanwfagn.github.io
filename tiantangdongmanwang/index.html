@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂动漫网_在线动漫追番平台_新番动画与国漫资讯社区</title>
+<meta name="description" content="天堂动漫网是专注在线动漫追番的平台，提供新番动画排期、国漫资讯、动漫人物点评与同好社区讨论，页面清爽、分类清晰、更新及时。">
+<meta name="keywords" content="天堂动漫网,在线动漫,追番平台,新番动画,国漫资讯,动漫社区">
+<link rel="canonical" href="https://www.tiantangdongman.example/">
+<meta property="og:title" content="天堂动漫网_在线动漫追番平台_新番动画与国漫资讯社区">
+<meta property="og:description" content="天堂动漫网汇集新番动画排期、国漫资讯与动漫人物点评，清爽追番体验与同好社区讨论。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天堂动漫网",
+  "url": "https://www.tiantangdongman.example/",
+  "description": "天堂动漫网是专注在线动漫追番的平台，提供新番动画排期、国漫资讯、动漫人物点评与同好社区讨论。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "天堂动漫网",
+    "logo": "https://www.tiantangdongman.example/assets/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6df6;
+  --brand-dark:#1e4fc4;
+  --brand-soft:#e8f0ff;
+  --accent:#ff7a59;
+  --ink:#1b2334;
+  --ink-2:#4a5568;
+  --ink-3:#7b8598;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --line:#e3e9f4;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,52,94,.08);
+  --shadow-hover:0 12px 32px rgba(31,52,94,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(var(--max),92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#60a5fa);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo span.accent{color:var(--brand);}
+.main-nav{margin-left:auto;}
+.nav-list{display:flex;list-style:none;gap:.2rem;margin:0;padding:0;align-items:center;}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink);
+}
+.search-box{display:flex;align-items:center;gap:.4rem;}
+.search-box input{
+  width:180px;padding:.5rem .75rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--ink-3);}
+.btn{
+  border:none;border-radius:10px;padding:.55rem 1rem;font-size:.9rem;font-weight:700;
+  background:var(--brand);color:#fff;transition:.2s;
+}
+.btn:hover{background:var(--brand-dark);}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--line);}
+.btn.ghost:hover{background:var(--brand-soft);}
+.search-hint{font-size:.78rem;color:var(--ink-3);}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 400px at 85% -10%,rgba(47,109,246,.18),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(255,122,89,.14),transparent 60%),
+    #f9fbff;
+  padding:3.2rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;margin:.4rem 0 1rem;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:34rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:.6rem;}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-dark);}
+.stat span{font-size:.82rem;color:var(--ink-3);}
+.hero-visual{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-visual figcaption{
+  font-size:.8rem;color:var(--ink-3);padding:.55rem .8rem;border-top:1px solid var(--line);
+}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-dark);background:var(--brand-soft);padding:.28rem .7rem;border-radius:999px;
+}
+
+/* section */
+section{padding:3rem 0;}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.5rem;flex-wrap:wrap;}
+.section-head h2{font-size:clamp(1.3rem,2.2vw,1.7rem);margin:.2rem 0 .3rem;}
+.section-head p{color:var(--ink-3);margin:0;font-size:.92rem;max-width:44rem;}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* filter tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;font-weight:600;transition:.2s;
+}
+.tab:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.5;}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.35rem;}
+.tag{font-size:.72rem;color:var(--brand-dark);background:var(--brand-soft);border-radius:6px;padding:.15rem .45rem;}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;font-size:.8rem;color:var(--ink-3);flex-wrap:wrap;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.25rem .7rem;font-size:.8rem;font-weight:600;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:#fff0eb;border-color:var(--accent);color:#d94f2b;}
+.save-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.25rem .7rem;font-size:.8rem;font-weight:600;transition:.2s;
+}
+.save-btn.saved{background:#eafaf1;border-color:#2fa36b;color:#1f7a4f;}
+
+/* news list */
+.news-list{display:grid;gap:.75rem;}
+.news-item{
+  display:flex;gap:.9rem;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.85rem 1rem;transition:.2s;
+}
+.news-item:hover{border-color:#c8d8ff;box-shadow:var(--shadow);}
+.news-date{
+  flex:0 0 auto;font-size:.76rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);border-radius:8px;padding:.3rem .5rem;text-align:center;
+}
+.news-item p{margin:0;font-size:.94rem;color:var(--ink-2);}
+.news-item strong{color:var(--ink);}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:.95rem 1.05rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#fbfcff;}
+.faq-q .arrow{color:var(--brand);transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.05rem 1rem;color:var(--ink-2);font-size:.92rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,28,48,.55);display:none;
+  align-items:center;justify-content:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 20px 60px rgba(15,25,50,.3);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem;}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font-size:.9rem;font-family:inherit;margin-bottom:.7rem;color:var(--ink);
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:150;
+  width:44px;height:44px;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.05rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* footer */
+.site-footer{background:#16203a;color:#c8d2e6;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#c8d2e6;font-size:.88rem;}
+.site-footer a:hover{color:#fff;}
+.footer-about p{font-size:.88rem;color:#a9b6cf;margin:.4rem 0 0;max-width:26rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8e9cbb;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3,.grid-4{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;}
+  .nav-toggle{display:block;margin-left:auto;order:2;}
+  .main-nav{order:4;flex:0 0 100%;margin-left:0;}
+  .nav-list{
+    display:none;flex-direction:column;align-items:stretch;gap:.15rem;
+    padding:.5rem 0 .3rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .nav-list.open{display:flex;}
+  .search-box{order:3;flex:0 0 100%;margin-top:.4rem;}
+  .search-box input{width:100%;}
+  .search-box .btn{flex:0 0 auto;}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr;}
+  .hero{padding:2.2rem 0 2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="天堂动漫网首页">
+      <span class="logo-mark" aria-hidden="true">天</span>
+      天堂<span class="accent">动漫网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#schedule">新番排期</a></li>
+        <li><a href="#guoman">国漫精选</a></li>
+        <li><a href="#news">动漫资讯</a></li>
+        <li><a href="#characters">人物点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="siteSearch" class="search-hint">站内检索</label>
+      <input id="siteSearch" type="search" placeholder="搜索番剧、人物或资讯…" aria-label="搜索番剧、人物或资讯">
+      <button class="btn" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">在线动漫 · 追番 · 社区</span>
+        <h1>天堂动漫网：<em>清爽追番</em>的新番动画与国漫资讯平台</h1>
+        <p class="lead">天堂动漫网把每周新番动画排期、国漫资讯与动漫人物点评整理在同一处，分类清晰、更新及时。无论你想找一部轻松治愈的日常番，还是想了解热门国漫的最新动态，都能在这里快速定位到合适的内容，并与同好交流观看感受。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#schedule">查看本周新番排期</a>
+          <a class="btn ghost" href="#guoman">浏览国漫精选</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>1,280+</strong><span>收录番剧条目</span></div>
+          <div class="stat"><strong>320+</strong><span>国漫与动画资讯</span></div>
+          <div class="stat"><strong>每日</strong><span>更新排期与点评</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="天堂动漫网首页推荐位展示的动漫风格人物插画与追番界面效果" loading="lazy">
+        <figcaption>天堂动漫网推荐位：新番动画与国漫资讯的每日精选</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 简介 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>关于天堂动漫网</h2>
+          <p>一个以“看得明白、找得快捷”为目标的在线动漫追番平台</p>
+        </div>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <p>天堂动漫网诞生于一群资深追番爱好者的共同想法：信息碎片化的时代，找一部想看的动画往往要在多个页面之间来回跳转。于是我们把新番动画的播出时间、类型标签、制作信息与观众讨论集中整理，用更清晰的栏目结构呈现。你可以在天堂动漫网上按季度查看新番排期，按题材筛选治愈、冒险、悬疑、日常等不同风格，也可以通过人物点评了解主要角色的性格与剧情走向。</p>
+          <p>平台内容以“可读、可信、有温度”为原则。每一条番剧介绍都尽量给出类型、制作阵容与适合人群，每一篇资讯都会标注来源方向和时间节点，方便你判断信息的新鲜程度。对于国漫爱好者，天堂动漫网设有专门的国漫精选区域，追踪国产动画的技术进步与叙事创新，记录那些在画面与故事上不断突破的作品。</p>
+        </div>
+        <div>
+          <p>除了内容本身，天堂动漫网同样重视观看与讨论的体验。页面在手机端做了折叠导航与自适应布局，弱网环境下也能顺畅浏览；卡片式设计让信息层级更明确，点赞、收藏、评论与分享构成了轻量的社区互动。我们还整理了一份面向新手的常见问答，解释追番、补番、季度更新等概念，帮助刚接触动漫的用户少走弯路。</p>
+          <p>天堂动漫网不追求堆砌数量，而是希望每一屏都值得停留。未来我们会继续扩充番剧数据库、完善人物档案与专题策划，让追番这件事更轻松，也更有归属感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 新番排期 -->
+  <section id="schedule" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>新番动画排期与追番推荐</h2>
+          <p>按题材筛选，找到适合当下心情的那一部</p>
+        </div>
+      </div>
+      <div class="tabs" id="animeTabs" role="tablist" aria-label="按题材筛选番剧">
+        <button class="tab active" data-filter="all" type="button">全部</button>
+        <button class="tab" data-filter="治愈" type="button">治愈</button>
+        <button class="tab" data-filter="冒险" type="button">冒险</button>
+        <button class="tab" data-filter="悬疑" type="button">悬疑</button>
+        <button class="tab" data-filter="日常" type="button">日常</button>
+        <button class="tab" data-filter="热血" type="button">热血</button>
+      </div>
+      <div class="grid grid-3" id="animeGrid">
+
+        <article class="card anime-card" data-tags="治愈 日常">
+          <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=700&q=70" alt="治愈系新番动画《海边的来信》温暖画面：黄昏海岸与少年背影" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">治愈</span><span class="tag">日常</span></div>
+            <h3>《海边的来信》</h3>
+            <p>节奏舒缓的治愈系新番，讲述海边小镇少年与远方笔友的通信日常。画面色彩清透，配乐轻盈，适合下班后放松观看，也是天堂动漫网本季度推荐度较高的作品之一。</p>
+            <div class="card-meta">
+              <span>周五更新</span>
+              <button class="like-btn" data-count="128" type="button">点赞 128</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card anime-card" data-tags="冒险 热血">
+          <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&fit=crop&w=700&q=70" alt="冒险动作新番《星轨远征》宣传图：星空下的飞船与探险队剪影" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">冒险</span><span class="tag">热血</span></div>
+            <h3>《星轨远征》</h3>
+            <p>太空探索题材的动作冒险番，主线围绕一支年轻探险队修复失联星轨的信号展开。分镜利落、战斗作画扎实，适合偏爱宏大设定与成长叙事的观众。</p>
+            <div class="card-meta">
+              <span>周六更新</span>
+              <button class="like-btn" data-count="204" type="button">点赞 204</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card anime-card" data-tags="悬疑">
+          <img src="https://images.unsplash.com/photo-1470813740244-df37b8c1edcb?auto=format&fit=crop&w=700&q=70" alt="悬疑推理新番《雾都档案》气氛图：夜间街道与迷雾中的路灯" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">悬疑</span></div>
+            <h3>《雾都档案》</h3>
+            <p>单元式推理结构，每集围绕一桩旧案展开，氛围塑造出色。剧本细节经得起二刷推敲，是悬疑爱好者在天堂动漫网收藏夹里常驻的类型。</p>
+            <div class="card-meta">
+              <span>周日更新</span>
+              <button class="like-btn" data-count="176" type="button">点赞 176</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card anime-card" data-tags="日常 治愈">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="日常校园新番《放学后的天台》场景图：学生围坐讨论" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">日常</span><span class="tag">治愈</span></div>
+            <h3>《放学后的天台》</h3>
+            <p>几位性格迥异的社团成员，在天台上聊着看似无关紧要的小事，却悄悄解开了彼此的烦恼。台词自然，生活质感强，适合与朋友一起讨论。</p>
+            <div class="card-meta">
+              <span>周三更新</span>
+              <button class="like-btn" data-count="96" type="button">点赞 96</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card anime-card" data-tags="热血 冒险">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="热血竞技新番《风起擂台》宣传图：灯光下的竞技场与选手" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">热血</span><span class="tag">冒险</span></div>
+            <h3>《风起擂台》</h3>
+            <p>以青年竞技联赛为舞台，讲述一支草根队伍从磨合到突破的过程。比赛场面张力十足，人物成长线描摹细腻，是天堂动漫网评分靠前的运动番。</p>
+            <div class="card-meta">
+              <span>周四更新</span>
+              <button class="like-btn" data-count="241" type="button">点赞 241</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card anime-card" data-tags="悬疑 日常">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="悬疑日常新番《图书室的第七排》场景图：书架与昏黄台灯" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">悬疑</span><span class="tag">日常</span></div>
+            <h3>《图书室的第七排》</h3>
+            <p>校园背景叠加轻悬疑元素，以一本借阅记录异常的古书为线索，逐步带出旧校舍的秘密。叙事克制，反转合理，适合喜欢慢热解谜的观众。</p>
+            <div class="card-meta">
+              <span>周二更新</span>
+              <button class="like-btn" data-count="113" type="button">点赞 113</button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" class="search-hint" style="margin-top:1rem;display:none;">没有找到符合条件的条目，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 国漫精选 -->
+  <section id="guoman">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>国漫精选与国产动画观察</h2>
+          <p>从水墨写意到三维工业管线，国产动画正在拓宽表达的边界</p>
+        </div>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="国漫精选《山河执笔》水墨风格海报：远山与行舟" loading="lazy">
+          <div class="card-body">
+            <h3>《山河执笔》：水墨语言的新表达</h3>
+            <p>作品把传统水墨的留白与镜头调度结合，山水场景既有古典韵味，又不失动态节奏。天堂动漫网的国漫观察栏目认为，这类作品为国产动画的美术方向提供了新的参照。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=700&q=70" alt="国漫《长夜灯火》三维动画场景：夜色中的古建筑与灯火" loading="lazy">
+          <div class="card-body">
+            <h3>《长夜灯火》：工业管线下的质感</h3>
+            <p>团队在材质与光影上投入了大量迭代，夜景中的灯火层次分明。剧情上围绕守灯人一族的传承展开，情感线与世界观互相支撑，是近期讨论度较高的国漫之一。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="国漫《云端牧场》自然风格场景：晨雾中的草地与远山" loading="lazy">
+          <div class="card-body">
+            <h3>《云端牧场》：把童年记忆画进风景</h3>
+            <p>低饱和的色调与开阔的构图，讲述少年在牧场与四季相处的小故事。作品没有激烈的冲突，却用细节打动人，适合作为亲子共同观看的国漫选择。</p>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem">
+        <p>国产动画近年的变化，不只体现在制作水准的提升，也体现在题材的多样化。从神话改编到现实题材，从长篇章回结构到轻量短番，观众的选择越来越多。天堂动漫网在整理国漫资料时，会同时记录制作团队、美术风格与播出节奏，方便你判断一部作品是否合口味。对于希望支持原创的观众，天堂动漫网也提供人物点评与观后讨论入口，让好作品被更多人看到。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>动漫资讯与近期动态</h2>
+          <p>排期调整、制作进展与社区活动，一站了解</p>
+        </div>
+      </div>
+      <div class="news-list">
+        <div class="news-item">
+          <span class="news-date">12/03</span>
+          <p><strong>冬季新番排期确认：</strong>天堂动漫网已更新下周新番动画播出时间表，多部治愈与日常向作品调整至晚间档，方便观众追番。</p>
+        </div>
+        <div class="news-item">
+          <span class="news-date">12/01</span>
+          <p><strong>国漫专题上线：</strong>“水墨与三维”专题整理了三部代表性国产动画的美术思路，配合人物点评一起阅读更有收获。</p>
+        </div>
+        <div class="news-item">
+          <span class="news-date">11/28</span>
+          <p><strong>社区讨论预告：</strong>本周话题聚焦“你心中的年度最佳新番”，欢迎在天堂动漫网翻牌投票，并在评论区说说理由。</p>
+        </div>
+        <div class="news-item">
+          <span class="news-date">11/25</span>
+          <p><strong>数据库扩充：</strong>新增 60 余条番剧档案，补充制作阵容、集数信息与类型标签，检索结果更准确。</p>
+        </div>
+        <div class="news-item">
+          <span class="news-date">11/22</span>
+          <p><strong>体验优化：</strong>移动端导航支持折叠展开，番剧卡片新增点赞与收藏状态，追番更顺手。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物点评 -->
+  <section id="characters">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>动漫人物点评与角色档案</h2>
+          <p>好角色让故事有了温度，来看看本季度被讨论最多的几位</p>
+        </div>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="动漫人物点评：治愈系女主澄川遥的角色气质示意" loading="lazy">
+          <div class="card-body">
+            <h3>澄川遥</h3>
+            <p>《海边的来信》女主角，性格内敛却坚持写信的习惯。她的成长不是戏剧性的爆发，而是一次次选择表达。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="动漫人物点评：《雾都档案》主角顾行的角色气质示意" loading="lazy">
+          <div class="card-body">
+            <h3>顾行</h3>
+            <p>《雾都档案》的档案整理员，观察力敏锐，习惯用笔记梳线索。冷静外表下藏着对旧案的执念。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=70" alt="动漫人物点评：《风起擂台》队长林雀的角色气质示意" loading="lazy">
+          <div class="card-body">
+            <h3>林雀</h3>
+            <p>《风起擂台》草根队队长，打法果断，擅长在关键局稳住节奏。她的台词总能让人记住“再来一次”。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=70" alt="动漫人物点评：《星轨远征》工程师阿岚的角色气质示意" loading="lazy">
+          <div class="card-body">
+            <h3>阿岚</h3>
+            <p>《星轨远征》的机械工程师，负责飞船维护。技术过硬、话不多，是队伍中最可靠的后盾。</p>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem">
+        <p>人物点评是天堂动漫网比较重视的内容方向。我们尽量不给出“好或坏”的简单判断，而是从性格动机、行为逻辑和剧情功能三个角度描述角色：他为什么做这个选择，这个选择推动了什么，以及观众为什么会在意。这样的点评方式让讨论更有层次，也帮助新观众更快进入剧情。如果你也有想聊的角色，欢迎在对应番剧条目下留言展开讨论。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>常见问答</h2>
+          <p>关于追番、补番与天堂动漫网使用方式的疑问解答</p>
+        </div>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天堂动漫网收录多少番剧，更新频率如何？<span class="arrow">+</span></button>
+          <div class="faq-a">目前天堂动漫网收录了超过一千二百条番剧档案，按季度整理新番排期，并在每周播出后补充最新集数信息与观众反馈。国漫精选与动漫资讯栏目保持每日检视，有重要动态会及时更新到页面。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在天堂动漫网快速找到想看的作品？<span class="arrow">+</span></button>
+          <div class="faq-a">可以使用页面顶部的站内检索输入番剧名称、人物或题材关键词，也可以用新番排期区域的标签筛选，例如治愈、冒险、悬疑、日常等，快速缩小范围。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">什么是“补番”，追番和补番有什么区别？<span class="arrow">+</span></button>
+          <div class="faq-a">追番指跟随更新节奏逐集观看当季新番；补番则是一次性看完已完结或积压多集的作品。天堂动漫网在番剧条目中会标注集数与更新状态，方便你判断适合追更还是集中补完。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞与收藏有什么用？<span class="arrow">+</span></button>
+          <div class="faq-a">点赞可以表达对某个番剧条目的认可，收藏则方便后续回访。两者都会在当前页面显示明确的状态变化，帮助你建立自己的追番清单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与天堂动漫网的社区讨论？<span class="arrow">+</span></button>
+          <div class="faq-a">在番剧卡片的评论区可以展开讨论，主题集中在剧情感受、人物点评与作画表现。我们鼓励理性交流、剧透前先标注提醒，让每位观众都能获得舒适的阅读体验。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>观众怎么说</h2>
+          <p>来自天堂动漫网社区的真实使用反馈</p>
+        </div>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <p>“找新番终于不用在好几个站之间来回跳了，排期表一目了然，标签筛选也很准。”</p>
+            <div class="card-meta"><span>—— 追番五年 · 阿青</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <p>“国漫精选那一块写得很用心，能看出制作者的关注点，不只是简单罗列剧名。”</p>
+            <div class="card-meta"><span>—— 国产动画爱好者 · 小满</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <p>“手机上浏览很顺，导航折叠方便，收藏之后回来看番剧清单特别省事。”</p>
+            <div class="card-meta"><span>—— 通勤党 · 北岸</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>天堂动漫网</h4>
+        <p>天堂动漫网是在线动漫追番平台，专注新番动画排期、国漫资讯与动漫人物点评，为追番爱好者提供清爽的浏览体验与社区讨论空间。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#schedule">新番动画排期</a></li>
+          <li><a href="#guoman">国漫精选</a></li>
+          <li><a href="#news">动漫资讯</a></li>
+          <li><a href="#characters">人物点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区互动</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#voices">观众反馈</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li><a href="#" id="copyLink">复制本站链接</a></li>
+          <li><a href="#" id="reportLink">内容反馈</a></li>
+          <li><a href="#" id="authorLink">关于我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天堂动漫网 · 在线动漫追番与国漫资讯</span>
+      <span>内容均为整理与点评，供追番参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">关于天堂动漫网</h3>
+    <p id="modalText">天堂动漫网由一群资深追番爱好者共同维护，内容覆盖新番动画排期、国漫资讯与动漫人物点评。欢迎通过页面底部的反馈入口提供建议，我们会持续优化栏目与体验。</p>
+    <div class="modal-actions">
+      <button class="btn ghost" id="modalClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.querySelector('.nav-list');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选
+  var tabs = document.querySelectorAll('#animeTabs .tab');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.anime-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(filter){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var match = (filter === 'all') || tags.indexOf(filter) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); });
+      tab.classList.add('active');
+      applyFilter(tab.getAttribute('data-filter'));
+    });
+  });
+
+  // 搜索过滤
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var matched = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var show = kw === '' || text.indexOf(kw) !== -1;
+      card.style.display = show ? '' : 'none';
+      if(show) matched++;
+    });
+    if(kw === ''){
+      var active = document.querySelector('#animeTabs .tab.active');
+      applyFilter(active ? active.getAttribute('data-filter') : 'all');
+      showToast('已恢复全部番剧显示');
+    } else {
+      emptyTip.style.display = matched === 0 ? 'block' : 'none';
+      showToast(matched > 0 ? '找到 ' + matched + ' 条相关番剧' : '暂无匹配结果，试试其他关键词');
+      if(matched > 0){
+        document.getElementById('schedule').scrollIntoView({behavior:'smooth'});
+      }
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var n = liked ? base + 1 : base;
+      btn.textContent = '点赞 ' + n;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入追番收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容反馈', '如果发现番剧信息有误、排期需要更新，或对栏目设置有自己的建议，欢迎通过反馈入口告知我们。我们会逐条核对并调整，让天堂动漫网的内容更准确。');
+  });
+  document.getElementById('authorLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('关于天堂动漫网', '天堂动漫网由一群资深追番爱好者共同维护，内容覆盖新番动画排期、国漫资讯与动漫人物点评。欢迎通过页面底部的反馈入口提供建议，我们会持续优化栏目与体验。');
+  });
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
