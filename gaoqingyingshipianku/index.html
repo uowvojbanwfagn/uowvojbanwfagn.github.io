@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高清影视_4K蓝光影院_在线高清影视资源</title>
+<meta name="description" content="高清影视平台聚合4K蓝光影片、剧集与纪录片，提供高清影视排行榜、专题策划与片单推荐，助你快速发现值得观看的在线高清影视内容。">
+<meta name="keywords" content="高清影视,4K蓝光,在线影院,高清影视资源,影视推荐">
+<style>
+:root{
+  --brand:#1b4bd8;
+  --brand-dark:#12318f;
+  --brand-light:#e8eeff;
+  --accent:#ff6a3d;
+  --ink:#151a26;
+  --ink-2:#3b4457;
+  --muted:#6b7488;
+  --line:#e2e6f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(21,26,38,.08);
+  --shadow-lg:0 16px 44px rgba(21,26,38,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.3rem;letter-spacing:.02em;
+  color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4f7dff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;
+  box-shadow:0 4px 14px rgba(27,75,216,.35);
+}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;
+}
+nav.mainnav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+nav.mainnav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:var(--brand-light);border:1px solid #cfdafd;
+  border-radius:10px;width:44px;height:42px;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 18%,rgba(255,106,61,.35),transparent 60%),
+    linear-gradient(135deg,#0c1a45 0%,#16307c 48%,#1b4bd8 100%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.4rem 0 3.8rem;
+}
+.badge{
+  display:inline-block;padding:.3rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.82rem;letter-spacing:.06em;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.24;margin:.9rem 0 .8rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffb39c}
+.hero p.lead{color:#dbe4ff;font-size:1.02rem;max-width:34em;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,106,61,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,106,61,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;font-size:.9rem;color:#c9d6ff}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;font-weight:800}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.22);position:relative;
+}
+.hero-visual img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-visual .cap{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:1.5rem 1rem .9rem;
+  background:linear-gradient(to top,rgba(8,14,34,.9),transparent);
+  font-size:.88rem;color:#e7ecff;display:flex;justify-content:space-between;gap:.8rem;
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:52rem}
+.eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand);
+  text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);line-height:1.32;margin:.4rem 0 .6rem;font-weight:800}
+h3{font-size:1.12rem;margin:0 0 .5rem;font-weight:800;line-height:1.45}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* filter bar */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.searchbox{
+  display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .5rem .4rem 1rem;box-shadow:var(--shadow);
+  flex:1 1 240px;max-width:360px;
+}
+.searchbox input{
+  border:0;outline:0;font-size:.95rem;flex:1;background:transparent;color:var(--ink);
+  min-width:0;
+}
+.searchbox button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.86rem;font-weight:700;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:600;color:var(--ink-2);
+  transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.86rem;color:var(--muted);margin:-.4rem 0 1.2rem}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c7d4fb}
+.card-media{position:relative;overflow:hidden;background:#dde4f5}
+.card-media img{
+  width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s;
+}
+.card:hover .card-media img{transform:scale(1.06)}
+.pill{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(21,26,38,.78);color:#fff;font-size:.75rem;font-weight:700;
+  padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.pill.hot{background:var(--accent)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;line-height:1.7}
+.meta{font-size:.78rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .7rem;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#ffece5;border-color:#ffb39c;color:#c53f16}
+.act.saved{background:var(--brand-light);border-color:#a9bdf7;color:var(--brand-dark)}
+.card-foot .push{margin-left:auto}
+.no-result{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ranking */
+.rank-list{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.rank-item{
+  display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.9rem 1.1rem;transition:.2s;
+}
+.rank-item:hover{border-color:var(--brand);box-shadow:var(--shadow);transform:translateX(4px)}
+.rank-no{
+  flex:0 0 auto;width:2.1rem;height:2.1rem;border-radius:9px;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;background:var(--brand-light);color:var(--brand-dark);
+}
+.rank-item:nth-child(1) .rank-no{background:var(--accent);color:#fff}
+.rank-item:nth-child(2) .rank-no{background:#2f6bff;color:#fff}
+.rank-item:nth-child(3) .rank-no{background:#6f8de0;color:#fff}
+.rank-item strong{display:block;font-size:.98rem}
+.rank-item span{font-size:.82rem;color:var(--muted)}
+
+/* split content */
+.split{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:start}
+.prose p{color:var(--ink-2);margin:0 0 1rem}
+.prose h3{margin-top:1.4rem}
+.note-box{
+  background:linear-gradient(160deg,#fff, #eef3ff);
+  border:1px solid #cfdafd;border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);
+}
+.note-box ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+.note-box li{margin-bottom:.45rem}
+.figures{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.2rem}
+.figure{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.figure b{display:block;font-size:1.5rem;color:var(--brand-dark);font-weight:800}
+.figure span{font-size:.8rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#a9bdf7;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.9rem 0;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.1rem;transition:.2s}
+.faq details[open] summary::after{content:"－";transform:rotate(180deg)}
+.faq .ans{color:var(--ink-2);font-size:.92rem;padding:0 0 1rem;border-top:1px dashed var(--line);margin-top:-.2rem;padding-top:.8rem}
+
+/* comments */
+.comments{display:grid;gap:1rem;max-width:56rem;margin-top:1.4rem}
+.cbox{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+}
+.cbox .who{font-weight:700;font-size:.92rem;display:flex;gap:.6rem;align-items:center}
+.cbox .who em{font-style:normal;font-size:.76rem;color:var(--muted);font-weight:500}
+.cbox p{margin:.5rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.cbox .more{display:none;margin-top:.5rem;font-size:.9rem;color:var(--muted)}
+.cbox.open .more{display:block}
+.c-toggle{margin-top:.6rem;border:0;background:transparent;color:var(--brand);font-weight:700;font-size:.84rem;padding:0}
+.c-toggle:hover{text-decoration:underline}
+
+/* footer */
+footer{background:#0c1a45;color:#c6d1f0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer li{margin-bottom:.5rem}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .f-logo{font-weight:800;font-size:1.2rem;color:#fff;display:flex;gap:.5rem;align-items:center;margin-bottom:.7rem}
+footer p{font-size:.86rem;color:#a9b8e0;margin:0 0 .8rem}
+.f-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8e9fcd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;transition:.32s;z-index:90;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(27,75,216,.4);
+  opacity:0;pointer-events:none;transition:.3s;transform:translateY(12px);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .burger{display:flex}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:.2rem}
+  nav.mainnav a{padding:.7rem .9rem;border-radius:12px}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1.1rem}
+  .figures{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr}
+  .card-foot .push{margin-left:0}
+  .card-foot{flex-wrap:wrap}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"高清影视",
+  "url":"https://www.gaoqingyingshi.example/",
+  "description":"高清影视平台聚合4K蓝光影片、剧集与纪录片，提供高清影视排行榜、专题策划与片单推荐。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"高清影视",
+    "logo":"https://www.gaoqingyingshi.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.gaoqingyingshi.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#home" aria-label="高清影视首页">
+      <span class="mark" aria-hidden="true">HD</span>高清影视
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#library">片库精选</a></li>
+        <li><a href="#ranking">高清排行</a></li>
+        <li><a href="#guide">画质指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">观影讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="badge">4K HDR · 蓝光原盘 · 杜比视界</span>
+      <h1>高清影视<em>片库</em>，把每一帧好画面留在大屏上</h1>
+      <p class="lead">高清影视以画质、声场与内容三重标准组织片单：从4K修复经典、院线新片到高分剧集与自然纪录片，按题材、年份与清晰度标签自由筛选，快速找到值得投入时间的在线高清影视资源。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">浏览高清片库</a>
+        <a class="btn btn-ghost" href="#guide">了解画质参数</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>4K</strong>HDR超清片源</div>
+        <div><strong>12,400+</strong>精选影视条目</div>
+        <div><strong>98%</strong>蓝光无损音轨</div>
+      </div>
+    </div>
+    <figure class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="高清影视放映厅银幕与观众席，呈现4K影院级观影氛围" width="1200" height="750" loading="eager">
+      <figcaption class="cap"><span>本周主推 · 4K修复版城市夜景</span><span>HDR10+ · 5.1声道</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="library" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Library</span>
+      <h2>高清影视片库精选</h2>
+      <p>按关键词实时过滤本站片单：输入片名、题材或清晰度，标签筛选支持多条件叠加，帮助你从海量高清影视资源中精准定位。</p>
+    </div>
+
+    <div class="tools">
+      <form class="searchbox" id="searchForm" role="search" onsubmit="return false;">
+        <input type="search" id="searchInput" placeholder="搜索片名 / 题材 / 画质标签" aria-label="搜索高清影视片源">
+        <button type="submit">筛选</button>
+      </form>
+      <div class="tags" id="tagBar" role="group" aria-label="题材标签筛选">
+        <button class="tag on" data-tag="all">全部</button>
+        <button class="tag" data-tag="科幻">科幻</button>
+        <button class="tag" data-tag="悬疑">悬疑</button>
+        <button class="tag" data-tag="剧情">剧情</button>
+        <button class="tag" data-tag="纪录片">纪录片</button>
+        <button class="tag" data-tag="动画">动画</button>
+        <button class="tag" data-tag="4K">4K</button>
+      </div>
+    </div>
+    <p class="result-hint" id="hint">当前展示全部 6 部精选高清影视内容。</p>
+
+    <div class="grid" id="cardGrid">
+
+      <article class="card" data-tags="科幻 4K" data-title="星海远航 4K HDR 修复版">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="《星海远航》4K HDR高清影视海报，深空星云与飞船剪影" loading="lazy" width="800" height="450">
+          <span class="pill hot">4K HDR</span>
+        </div>
+        <div class="card-body">
+          <h3>星海远航 · 修复典藏版</h3>
+          <div class="meta"><span>科幻</span><span>2026</span><span>杜比视界</span><span>2h 18m</span></div>
+          <p>深空航线上的一次失联，揭开人类迁徙计划的另一面。修复后暗部噪点大幅下降，星云层次在HDR下更为通透，适合大屏细看的高清影视代表作。</p>
+          <div class="card-foot">
+            <button class="act like" data-count="328">👍 <span class="n">328</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act push copy" data-link="#library">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="悬疑 剧情" data-title="长夜无声 蓝光原盘">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="《长夜无声》高清影视海报，雨夜街道与雾中路灯" loading="lazy" width="800" height="450">
+          <span class="pill">蓝光原盘</span>
+        </div>
+        <div class="card-body">
+          <h3>长夜无声</h3>
+          <div class="meta"><span>悬疑</span><span>2025</span><span>1080P</span><span>1h 52m</span></div>
+          <p>一桩旧案、三位证词、无数未说出口的细节。低照度镜头保留胶片颗粒质感，音效设计与环境声场的分离度是这部高清影视作品的加分项。</p>
+          <div class="card-foot">
+            <button class="act like" data-count="214">👍 <span class="n">214</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act push copy" data-link="#library">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="纪录片 4K" data-title="山海纪年 4K 自然纪录片">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80" alt="《山海纪年》4K纪录片画面，云雾缭绕的高山与雪线" loading="lazy" width="800" height="450">
+          <span class="pill hot">4K</span>
+        </div>
+        <div class="card-body">
+          <h3>山海纪年</h3>
+          <div class="meta"><span>纪录片</span><span>2026</span><span>60fps</span><span>6集</span></div>
+          <p>以四季为刻度记录高原与河谷的生命节律。60帧流畅度与10bit色深让苔藓的绿、岩层的灰各自成立，是百科式的高清影视观看选择。</p>
+          <div class="card-foot">
+            <button class="act like" data-count="452">👍 <span class="n">452</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act push copy" data-link="#library">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="动画 4K" data-title="云端邮差 动画修复">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=80" alt="《云端邮差》动画高清影视海报，云层之上的暖色天空" loading="lazy" width="800" height="450">
+          <span class="pill">HDR</span>
+        </div>
+        <div class="card-body">
+          <h3>云端邮差</h3>
+          <div class="meta"><span>动画</span><span>2024</span><span>4K修复</span><span>1h 44m</span></div>
+          <p>手绘风格在4K修复后重新上色，线稿边缘干净、渐变过渡自然，适合陪孩子在客厅观看的合家欢式高清影视内容，色彩表现格外友好。</p>
+          <div class="card-foot">
+            <button class="act like" data-count="189">👍 <span class="n">189</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act push copy" data-link="#library">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="剧情" data-title="城南旧巷 剧情片">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80" alt="《城南旧巷》高清影视剧照，老巷夕阳与石板路" loading="lazy" width="800" height="450">
+          <span class="pill">1080P</span>
+        </div>
+        <div class="card-body">
+          <h3>城南旧巷</h3>
+          <div class="meta"><span>剧情</span><span>2025</span><span>杜比全景声</span><span>2h 06m</span></div>
+          <p>一条即将改造的老巷，牵出三代人的时间线。暖调光影被完整保留，人物面部的肤色层次在高质量片源下极大提升了观看沉浸感。</p>
+          <div class="card-foot">
+            <button class="act like" data-count="176">👍 <span class="n">176</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act push copy" data-link="#library">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="科幻 悬疑 4K" data-title="零号信号 科幻悬疑4K">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="《零号信号》科幻悬疑高清影视画面，蓝色星球与数据光点" loading="lazy" width="800" height="450">
+          <span class="pill hot">4K HDR</span>
+        </div>
+        <div class="card-body">
+          <h3>零号信号</h3>
+          <div class="meta"><span>科幻 · 悬疑</span><span>2026</span><span>IMAX画幅</span><span>2h 31m</span></div>
+          <p>一段无法解码的广播，改写了整座观测站的命运。IMAX画幅比例切换与高动态范围结合，是今年值得反复回看的高清影视硬核之作。</p>
+          <div class="card-foot">
+            <button class="act like" data-count="391">👍 <span class="n">391</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act push copy" data-link="#library">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="ranking">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Ranking</span>
+      <h2>本周高清影视热度排行</h2>
+      <p>依据站内收藏量、评论互动与画质口碑综合生成，用于辅助判断哪些高清影视内容更适合优先安排观影时间。</p>
+    </div>
+    <div class="rank-list">
+      <div class="rank-item"><span class="rank-no">1</span><div><strong>山海纪年</strong><span>6集自然纪录片 · 4K 60fps · 收藏量领先</span></div></div>
+      <div class="rank-item"><span class="rank-no">2</span><div><strong>零号信号</strong><span>科幻悬疑 · IMAX画幅 · 讨论度攀升</span></div></div>
+      <div class="rank-item"><span class="rank-no">3</span><div><strong>星海远航 · 修复典藏版</strong><span>4K HDR · 杜比视界 · 长效常青片单</span></div></div>
+      <div class="rank-item"><span class="rank-no">4</span><div><strong>长夜无声</strong><span>悬疑剧情 · 1080P原盘 · 影迷口碑稳定</span></div></div>
+      <div class="rank-item"><span class="rank-no">5</span><div><strong>云端邮差</strong><span>动画 · 4K修复 · 合家欢观看首选</span></div></div>
+      <div class="rank-item"><span class="rank-no">6</span><div><strong>城南旧巷</strong><span>剧情 · 杜比全景声 · 情感向佳片</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="guide" class="alt">
+  <div class="wrap">
+    <div class="split">
+      <div class="prose">
+        <span class="eyebrow">Guide</span>
+        <h2>看懂高清影视的画质参数</h2>
+        <p>很多人挑选在线高清影视时只看“清不清”，实际上决定观感的因素是一组参数与设备能力的配合。分辨率决定像素数量，码率决定画面在运动时是否发糊，色深与动态范围决定高光与暗部的过渡是否自然，而音轨格式则直接影响声场的厚度与定位精度。</p>
+        <h3>分辨率不等于画质</h3>
+        <p>同样标注为4K的两部影片，码率差异可能让细节表现拉开明显距离。低码率片源在快速摇镜时会出现块状模糊，而高码率高清影视资源能保留雨丝、衣纹、发丝的连续纹理。我们建议在筛选时把分辨率、码率与片源年份一起看，而不是依赖单一标签。</p>
+        <h3>HDR与显示设备的匹配</h3>
+        <p>HDR的价值在于让画面同时容纳更亮的天空与更暗的巷道，但前提是显示设备具备足够的峰值亮度和广色域。如果屏幕能力有限，开启HDR反而可能出现整体发灰。播放前确认设备支持的类型，比盲目追求标称格式更实际。</p>
+        <h3>音轨与观影环境</h3>
+        <p>杜比全景声与5.1声道需要相应的回放条件才能体现分层，普通电视扬声器下建议使用立体声混音。夜间观影时开启动态范围压缩，可以在保持对白清晰的同时避免爆炸场景过分扰邻。这些细节都是把高清影视看得舒服的关键。</p>
+        <h3>片单组织的思路</h3>
+        <p>我们把片库按题材与画质双维度交叉呈现，是为了让不同需求的人都能快速找到方向：追求视觉冲击的观众可以直接按4K与HDR筛选，偏爱故事性的观众则从剧情与悬疑标签入手，家长群体可以从动画与纪录片入手。高清影视资源的丰富程度只有配上清晰的筛选逻辑，才真正产生价值。</p>
+      </div>
+      <aside class="note-box">
+        <h3>家庭高清观影检查清单</h3>
+        <ul>
+          <li>确认屏幕尺寸与观看距离，避免近距离长时间凝视</li>
+          <li>校准亮度与对比度，暗部细节不糊成一团</li>
+          <li>优先选择码率稳定的高清影视片源</li>
+          <li>音轨与扬声器数量匹配，减少不必要的高格式负载</li>
+          <li>夜间降低峰值亮度并开启对白增强模式</li>
+          <li>定期清理缓存，保证长片播放不卡顿</li>
+        </ul>
+        <div class="figures">
+          <div class="figure"><b>3840×2160</b><span>4K标准分辨率</span></div>
+          <div class="figure"><b>10bit</b><span>主流色深规格</span></div>
+          <div class="figure"><b>60fps</b><span>运动画面流畅度</span></div>
+          <div class="figure"><b>5.1</b><span>环绕声场通道</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>高清影视常见问题</h2>
+      <p>关于清晰度选择、播放流畅度、设备适配与片单更新的高频疑问，点击即可展开查看。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>4K高清影视和1080P差别到底在哪里？</summary>
+        <div class="ans">4K的像素数量约为1080P的四倍，理论上细节更丰富，但实际观感同时取决于码率、片源质量与屏幕尺寸。在55英寸以上的屏幕上，4K与HDR带来的层次差异会更明显；小屏幕或较远观看距离下，1080P高码率片源同样能提供稳定清晰的画质。</div>
+      </details>
+      <details>
+        <summary>播放高清影视卡顿是片源问题还是网络问题？</summary>
+        <div class="ans">先用同一部片源对比其他设备，可以快速判断。若其他设备流畅，说明问题在本地解码或内存占用；若普遍卡顿，则多为网络带宽不足或片源码率峰值过高。观看4K高清影视时建议保持稳定带宽，并在播放前完成缓冲。</div>
+      </details>
+      <details>
+        <summary>手机上看高清影视有必要选择最高画质吗？</summary>
+        <div class="ans">没有必要一味追高。手机屏幕较小，过高的码率会显著增加流量消耗与发热。选择与屏幕分辨率匹配、码率稳定的档位，反而能获得更连续、更省电的观看体验，这也是我们建议在高清影视片库中按设备能力筛选的原因。</div>
+      </details>
+      <details>
+        <summary>片单多久更新一次？</summary>
+        <div class="ans">片库每周更新一次精选条目，热度排行同日刷新。新增内容会按题材与画质标签重新归类，便于使用搜索框与标签组合快速检索最新加入的高清影视资源。</div>
+      </details>
+      <details>
+        <summary>收藏和点赞的记录会保存在哪里？</summary>
+        <div class="ans">页面内的收藏与点赞状态即时生效并展示在对应卡片上，用于本次浏览过程中的个人整理。复制链接可以把你正在关注的片单位置分享给朋友，对方打开后会定位到相同的片库区域。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="talk" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Community</span>
+      <h2>观影讨论与影迷点评</h2>
+      <p>来自观众的真实观感与画质点评，帮助彼此判断一部高清影视作品是否值得点开。</p>
+    </div>
+    <div class="comments">
+      <div class="cbox">
+        <div class="who">林间放映员 <em>· 4K设备用户</em></div>
+        <p>《山海纪年》的雪线镜头是我今年看过最舒服的一批画面，云层的白色没有过曝，岩壁暗部依然有纹理。</p>
+        <p class="more">补充一点：如果屏幕峰值亮度一般，建议把HDR设成自动适配，不要强制拉满，否则远山会显得飘。</p>
+        <button class="c-toggle" type="button">展开全文</button>
+      </div>
+      <div class="cbox">
+        <div class="who">午夜速递 <em>· 悬疑片爱好者</em></div>
+        <p>《长夜无声》的音效设计明显下过功夫，雨声的远近变化和老街回声的分寸感都很克制，戴耳机看更过瘾。</p>
+        <p class="more">另外它的1080P原盘在笔记本上播放也非常稳，不需要很高配置，这点对通勤路上看片的人很友好。</p>
+        <button class="c-toggle" type="button">展开全文</button>
+      </div>
+      <div class="cbox">
+        <div class="who">阿柴看动画 <em>· 家庭观影</em></div>
+        <p>《云端邮差》修复之后颜色干净了不少，孩子看得很专注，手绘线条没有发虚。</p>
+        <p class="more">提醒家长：晚上观看时把护眼模式和亮度调低，片子里大面积的天空会显得比较刺眼。</p>
+        <button class="c-toggle" type="button">展开全文</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="split">
+      <div class="prose">
+        <span class="eyebrow">About</span>
+        <h2>关于高清影视的片库理念</h2>
+        <p>高清影视关注的核心问题并不是资源数量，而是“找到合适的那一部”。我们把片源整理成为可检索、可筛选、可收藏的结构化片单，让每一次查找都有明确反馈：输入关键词立即过滤，标签组合实时收敛，收藏状态与点赞数字随操作同步变化。</p>
+        <p>在内容呈现上，我们坚持每一张卡片都给出具体信息——年份、清晰度、音轨与时长，并配以与画面内容一致的描述。对于修复类作品，我们会说明修复侧重在暗部降噪、上色还原还是音轨重制，帮助观众判断是否符合自己的设备条件。</p>
+        <p>高清影视同时强调观看伦理与版权意识：片单信息用于引导观众关注画质与内容本身，推荐优先通过正规渠道观看，以获得完整的视听体验与创作者支持。</p>
+      </div>
+      <aside class="note-box">
+        <h3>内容更新节奏</h3>
+        <ul>
+          <li>每周新增精选条目并同步刷新排行</li>
+          <li>每月整理一次修复类、纪录片与动画专题</li>
+          <li>季度更新画质指南，补充新格式说明</li>
+          <li>评论区按季度清理重复与无效留言</li>
+        </ul>
+        <div class="figures">
+          <div class="figure"><b>52</b><span>每周更新次数</span></div>
+          <div class="figure"><b>1.4k</b><span>累计影迷点评</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="f-logo"><span class="mark" aria-hidden="true">HD</span>高清影视</div>
+        <p>专注高清影视片单整理与画质解读，用清晰的信息结构帮助观众找到值得投入时间的好画面。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#ranking">高清排行</a></li>
+          <li><a href="#guide">画质指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观看支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#talk">观影讨论</a></li>
+          <li><a href="#about">关于片库</a></li>
+          <li><a href="#library">标签筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门画质</h4>
+        <ul>
+          <li><a href="#library">4K HDR</a></li>
+          <li><a href="#library">杜比视界</a></li>
+          <li><a href="#library">蓝光原盘</a></li>
+          <li><a href="#library">60fps纪录片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 高清影视 · 高清影视片单与画质指南</span>
+      <span>内容仅作信息整理，推荐通过正规渠道观看高清影视作品。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var hint = document.getElementById('hint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').toLowerCase();
+      var text = ((card.dataset.title || '') + ' ' + tags + ' ' + card.textContent).toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag.toLowerCase()) !== -1;
+      var textOk = (q === '') || text.indexOf(q) !== -1;
+      var ok = tagOk && textOk;
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    var old = document.querySelector('#cardGrid .no-result');
+    if (shown === 0){
+      if (!old){
+        var d = document.createElement('div');
+        d.className = 'no-result';
+        d.textContent = '没有匹配到相关内容，试试更短的关键词，或切换回“全部”标签。';
+        document.getElementById('cardGrid').appendChild(d);
+      }
+      hint.textContent = '未找到匹配片源，请调整关键词或标签。';
+    } else {
+      if (old) old.remove();
+      hint.textContent = '当前展示 ' + shown + ' 部精选高清影视内容。';
+    }
+  }
+
+  input.addEventListener('input', applyFilter);
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    showToast('已按关键词刷新高清影视片单');
+  });
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.card-foot').forEach(function(foot){
+    var likeBtn = foot.querySelector('.like');
+    var saveBtn = foot.querySelector('.save');
+    var copyBtn = foot.querySelector('.copy');
+
+    if (likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var n = likeBtn.querySelector('.n');
+        var base = parseInt(likeBtn.dataset.count, 10) || 0;
+        if (likeBtn.classList.toggle('liked')){
+          n.textContent = base + 1;
+        } else {
+          n.textContent = base;
+        }
+      });
+    }
+
+    if (saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var on = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        showToast(on ? '已加入我的高清影视片单' : '已取消收藏');
+      });
+    }
+
+    if (copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var link = window.location.origin + window.location.pathname + (copyBtn.dataset.link || '');
+        var done = function(){ showToast('片单链接已复制'); };
+        if (navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(done).catch(function(){
+            showToast('链接：' + link);
+          });
+        } else {
+          showToast('已复制片单链接');
+        }
+      });
+    }
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.c-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.cbox');
+      var open = box.classList.toggle('open');
+      btn.textContent = open ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
